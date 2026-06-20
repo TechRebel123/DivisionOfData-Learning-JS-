@@ -1,0 +1,60 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+#H1{
+    text-align: center;
+    padding-top: 30px;
+    color: white;
+}
+
+#Submit{
+    font-size: 1.3em;
+    border-radius: 5px;
+    background-color: aqua;
+    cursor: pointer;
+    transition: background-color 0.1s ease-in-out;
+}
+
+.SubmitBtn{
+    text-align: center;
+}
+
+#Submit:hover{
+    background-color: rgb(67, 170, 165);
+}
+
+#Error{
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    font-size: 2em;
+    color: red;
+}
+
+.Labels{
+    text-align: center;
+    font-size: 1.6em;
+    display: inline-block;
+    width: 100%;
+}
+
+.LabelsFor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.Input1 {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Optional: Centers vertically */
+}
+.Input2 {
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Optional: Centers vertically */
+}
+
